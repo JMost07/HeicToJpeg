@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "yWV7zz/JrMU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\joshu\\source\\repos\\HeicToJpeg\\HeicToJpeg\\HeicToJpeg.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\joshu\\.nuget\\packages\\magick.net-q8-anycpu\\14.11.1\\magick.net-q8-anycpu.14.11.1.nupkg.sha512",
+    "C:\\Users\\joshu\\.nuget\\packages\\magick.net.core\\14.11.1\\magick.net.core.14.11.1.nupkg.sha512",
+    "C:\\Users\\joshu\\.nuget\\packages\\microsoft.net.illink.tasks\\10.0.5\\microsoft.net.illink.tasks.10.0.5.nupkg.sha512",
+    "C:\\Users\\joshu\\.nuget\\packages\\sixlabors.imagesharp\\3.1.12\\sixlabors.imagesharp.3.1.12.nupkg.sha512",
+    "C:\\Users\\joshu\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x64\\10.0.5\\microsoft.netcore.app.runtime.win-x64.10.0.5.nupkg.sha512",
+    "C:\\Users\\joshu\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x64\\10.0.5\\microsoft.windowsdesktop.app.runtime.win-x64.10.0.5.nupkg.sha512",
+    "C:\\Users\\joshu\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x64\\10.0.5\\microsoft.aspnetcore.app.runtime.win-x64.10.0.5.nupkg.sha512"
+  ],
+  "logs": []
+}
